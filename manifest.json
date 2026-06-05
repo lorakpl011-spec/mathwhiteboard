@@ -1,0 +1,26 @@
+{
+  "name": "Math Whiteboard",
+  "short_name": "MathWB",
+  "description": "Tablica matematyczna z rysowaniem, figurami 2D, bryłami 3D, zdjęciami i nieskończoną kartką.",
+  "lang": "pl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060914",
+  "theme_color": "#060914",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
